@@ -1,0 +1,8 @@
+{
+  "name": "국립청소년우주센터 스탬프 투어",
+  "description": "다양한 우주 미션과 미니게임을 통해 스탬프를 모으고 우주 전문가가 되어보세요!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
